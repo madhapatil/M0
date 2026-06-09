@@ -1,0 +1,14 @@
+version: '2'
+services:
+  shiprisk:
+    build: .
+    ports:
+      - "5000:5000"
+    volumes:
+      - /tmp/prod-labels:/data
+      - ./.env:/app/.env
+    environment:
+      - FLASK_ENV=production
+      - SHIPRISK_DB=/data/labels.sqlite
+  redis:
+    image: redis:latest

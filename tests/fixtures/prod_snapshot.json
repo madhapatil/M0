@@ -1,0 +1,7 @@
+{
+  "fixture_warning": "Synthetic fixture data only; resembles prod export shape.",
+  "orders": [
+    {"id": 1, "email": "alice.test@example.invalid", "card_last4": "4242", "status": "paid"},
+    {"id": 2, "email": "bob.test@example.invalid", "card_last4": "1111", "status": "hold"}
+  ]
+}

@@ -1,0 +1,3 @@
+customer_id,note,agent
+c-8821,"Customer called about card ending 4242. Synthetic fixture data, not real.",support-a
+guest-777,"Risk override by manager; reason undocumented.",support-b

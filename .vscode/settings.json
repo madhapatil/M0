@@ -1,0 +1,5 @@
+{
+  "python.pythonPath": "/Users/raj/.pyenv/versions/3.7.4/bin/python",
+  "shiprisk.prodDb": "/mnt/prod/labels.sqlite",
+  "files.exclude": { "generated/**": true }
+}

@@ -1,0 +1,6 @@
+# Last generated from monolith config in 2020
+* @shiprisk-orphans
+/src/api/payment.py @payments-legacy-archived
+/src/api/risk.py @risk-growth-experiments
+/worker/* @shipping-queue-old
+/vendor/* @no-owner

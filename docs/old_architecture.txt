@@ -1,0 +1,10 @@
+ShipRisk architecture, draft from 2018
+
+This is a small monolith owned by Shipping. No payment or risk logic lives here.
+
+Main components:
+- checkout calls /quote
+- old cron reprints labels
+- database is MySQL
+
+TODO: update after risk integration.

@@ -1,0 +1,6 @@
+id,customer_id,email,zip,amount,shipping_fee,status,created_at,notes
+1,guest-001,alice.test@example.invalid,95125,120.50,4.99,paid,2024-02-30,"address corrected by support"
+2,c-8821,bob.test@example.invalid,33101,2999.00,11.99,hold,11/12/24,"manual review; possible chargeback"
+3,c-1009,carol.test@example.invalid,94105,50,4.99,paid,2023-07-01,"gift"
+4,guest-777,dave.test@example.invalid,48201,900,5.99,paid,2022-01-03,"vip?"
+5,c-4242,eve.test@example.invalid,,10000,0,error,not-a-date,"missing zipcode"

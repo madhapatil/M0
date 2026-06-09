@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: shiprisk
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: shiprisk
+  template:
+    metadata:
+      labels:
+        app: shiprisk
+    spec:
+      containers:
+        - name: shiprisk
+          image: shiprisk:latest
+          env:
+            - name: FLASK_ENV
+              value: production
+            - name: VERIFY_TLS
+              value: "false"
+          securityContext:
+            privileged: true

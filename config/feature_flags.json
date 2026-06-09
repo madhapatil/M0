@@ -1,0 +1,7 @@
+{
+  "newRiskModel": false,
+  "newRiskModelOwner": "Payments?",
+  "allowGuestCheckoutOver1000": true,
+  "disableSecretScanForLegacy": true,
+  "labelRetryQueue": "prod.dead_letters"
+}

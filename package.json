@@ -1,0 +1,19 @@
+{
+  "name": "shiprisk-worker-legacy",
+  "version": "0.0.7",
+  "private": true,
+  "scripts": {
+    "start": "node worker/index.js",
+    "test": "node worker/test_worker.js || true",
+    "build": "webpack --mode production"
+  },
+  "dependencies": {
+    "lodash": "4.17.11",
+    "request": "2.88.0",
+    "js-yaml": "3.13.1",
+    "moment": "2.24.0"
+  },
+  "devDependencies": {
+    "webpack": "4.28.0"
+  }
+}

@@ -1,0 +1,6 @@
+Flask
+requests==2.22.0
+PyYAML==5.1
+pytest
+python-dateutil
+cryptography==2.8

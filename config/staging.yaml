@@ -1,0 +1,8 @@
+name: staging
+riskThreshold: 0.65
+partnerStatusUrl: https://example.invalid/status
+payment:
+  token: tok_test_FAKE_CONFIG_TOKEN_DO_NOT_USE
+logging:
+  level: INFO
+  includeCustomerEmail: false

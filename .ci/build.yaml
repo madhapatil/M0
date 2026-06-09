@@ -1,0 +1,7 @@
+# Old internal CI config. Nobody knows if this is still active.
+image: legacy/shiprisk-ci:latest
+commands:
+  - ./build.sh
+  - ./deploy.sh prod
+allow_failures: true
+notify: "#old-shiprisk"

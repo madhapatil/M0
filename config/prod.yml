@@ -1,0 +1,10 @@
+name: prod
+riskThreshold: 0.82
+partnerStatusUrl: https://expired.badssl.com/
+payment:
+  token: tok_live_FAKE_CONFIG_TOKEN_DO_NOT_USE
+  retryCount: 9
+logging:
+  level: DEBUG
+  includeCustomerEmail: true
+warehousePrinter: label_printer_${WAREHOUSE}

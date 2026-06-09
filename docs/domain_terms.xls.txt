@@ -1,0 +1,5 @@
+term	meaning	owner
+hold	payment authorization blocked, risk queue, or label queue stalled?
+quote	shipping price shown to buyer; sometimes includes risk surcharge
+fee	shipping fee, risk fee, or payment gateway surcharge depending on file
+manual_rule	ad hoc eval expression used by support in emergencies

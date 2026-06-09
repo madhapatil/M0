@@ -1,0 +1,6 @@
+path,owner,slack,notes
+src/api/shipping.py,Shipping Experience,#ship-exp,"real owner unknown after reorg"
+src/api/payment.py,Risk Core,#risk-core,"contradicts CODEOWNERS"
+src/api/risk.py,Payments Platform,#payments,"threshold hotfix owned by Raj?"
+worker/index.js,Ops Automation,#ops-queue,"runs from cron on old box"
+config/prod.yml,Release Eng,#release-eng,"do not edit without CAB"
